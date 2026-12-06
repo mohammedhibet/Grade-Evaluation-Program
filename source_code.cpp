@@ -2,28 +2,6 @@
 =========================================================
         STUDENT GRADE EVALUATION SYSTEM
 =========================================================
-
- Section 53 - Group 3 Assignment Project
-
- Group Members:
- --------------------------------------------------------
- | No | Name                  | ID Number              |
- --------------------------------------------------------
- | 1  | Mohammed Hibet        | UGR/40207/18           |
- | 2  | Naol Biyena           | UGR/40327/18           |
- | 3  | Ebsa Daniel           | UGR/39281/18           |
- | 4  | Sisay Bejiga          | UGR/40575/18           |
- | 5  | Salahadin Shemsu      | UGR/40489/18           |
- | 6  | Tibebu Ermiyas        | UGR/40654/18           |
- | 7  | Yahye Ibrahim         | UGR/41416/18           |
- | 8  | Yeabsira Temtime      | UGR/40731/18           |
- | 9  | Mersimoy Bedaso       | UGR/40084/18           |
- | 10 | Yonatan Abushet       | UGR/40816/18           |
- --------------------------------------------------------
-
- Project Title:
- Mini Student Grade Evaluation System with File Output
-
  Description:
  This program accepts student information and marks,
  calculates average results, assigns grades, displays
